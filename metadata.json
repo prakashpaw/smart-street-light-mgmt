@@ -1,0 +1,5 @@
+{
+  "name": "Lumina IoT Street Light Manager",
+  "description": "An IoT street light management system dashboard with scheduling and energy monitoring.",
+  "requestFramePermissions": []
+}
